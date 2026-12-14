@@ -82,3 +82,8 @@ python ramjet_gui.py
 ## License
 
 This project utilizes the OpenMDAO and PyCycle frameworks. Please refer to their respective licenses for usage terms.
+
+## Simulation Results
+
+![pyCycle Turbojet OPR Design Sweep (Mach 0.8, 35,000 ft)](docs/plots/turbojet_cycle_sweep.png)
+
